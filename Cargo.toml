@@ -1,0 +1,20 @@
+[package]
+name = "bench-insert-remove"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[dev-dependencies]
+criterion = "0.8.1"
+fastrand = "2.3.0"
+heapless = { git = "https://github.com/MoSal/heapless", rev = "58a59a58662293ae2afa46c6e67414b7329edfef" }
+memchr = "2.7.6"
+
+[[bench]]
+name = "remove_insert_u16"
+harness = false
+
+[[bench]]
+name = "remove_insert_u8"
+harness = false
